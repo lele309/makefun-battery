@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I didn't die at 12%, I retired early: you ignored every warning since 20% and still opened the camera, the flashlight and a video of a cat."
+TEXT = "I warned you at 20%, 15%, then 12% — after that I wasn't dying, I was filing for divorce from your flashlight."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
